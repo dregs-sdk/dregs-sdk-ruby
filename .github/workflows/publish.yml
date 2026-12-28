@@ -85,7 +85,7 @@ jobs:
       # Pinned to an exact version: this action publishes only exact tags (v1.0.0, v2.0.0,
       # v2.1.0) and no floating major alias, so `@v1` does not resolve to anything.
       - name: Authenticate to RubyGems
-        uses: rubygems/configure-rubygems-credentials@v2.1.0
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Publish
         run: gem push dregs-*.gem
